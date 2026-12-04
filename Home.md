@@ -1,63 +1,75 @@
 
-# ✳ Artfolio — Documentación oficial
+# ✳ Requerimientos técnicos
 
-### A little corner of the internet for creative souls.
+Artfolio v1.0.1 es una aplicación web desarrollada
+mediante Java, Jakarta EE y MySQL.
 
-![Version](https://img.shields.io/badge/version-1.0.1-e8ddff)
-![Java](https://img.shields.io/badge/Java-25-ffd4e7)
-![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-11-d9edff)
+## Software requerido
 
-## ♡ Bienvenida
+| Tecnología | Versión | Función |
+|---|---|---|
+| Java JDK | 25 | Compilación y ejecución |
+| Apache NetBeans | 31 | Ambiente de desarrollo |
+| Jakarta EE | 11 | Plataforma empresarial |
+| GlassFish | 8.0.0 | Servidor de aplicaciones y HTTP |
+| MySQL Server | 8.x | Base de datos |
+| Maven | 3.9.x recomendado | Compilación y dependencias |
+| Git | Compatible | Control de versiones |
+| GitHub | Servicio web | Repositorio |
+| GitHub Actions | Servicio web | Integración continua |
+| Zube | Servicio web | Gestión de actividades |
 
-Bienvenido a la documentación oficial de Artfolio,
-una plataforma web artística desarrollada para el
-caso de estudio Estudio Creativo Aurora.
+## Dependencias adicionales
 
-Esta documentación corresponde a la Fase IV.
-Resultados del proyecto de Taller de productividad
-basada en herramientas tecnológicas.
+| Dependencia | Versión |
+|---|---|
+| Jakarta EE API | 11.0.0 |
+| MySQL Connector/J | 9.3.0 |
+| JUnit Jupiter | 5.11.4 |
+| Maven Compiler Plugin | 3.14.1 |
+| Maven WAR Plugin | 3.4.0 |
+| Maven Surefire Plugin | 3.5.2 |
 
-Su propósito es facilitar la instalación, configuración,
-utilización, mantenimiento y evolución de la aplicación.
+Las dependencias se encuentran declaradas en pom.xml.
 
-## ✿ Información general
+## Hardware recomendado
 
-- **Producto:** Artfolio
-- **Versión:** 1.0.1
-- **Organización:** Estudio Creativo Aurora
-- **Autora:** a sunny
-- **Modalidad:** Implementación local
-- **Año:** 2026
+- Procesador de 64 bits.
+- Memoria RAM de 8 GB.
+- 10 GB de almacenamiento disponible.
+- Windows 10 u 11.
+- Navegador actualizado.
 
-## 📚 Índice de documentación
+## Puertos
 
-1. [Resumen ejecutivo y arquitectura](https://github.com/AndreaAN3/Artfolio#resumen)
-2. [Requerimientos técnicos](Requerimientos-tecnicos)
-3. [Manual de instalación](Manual-de-instalacion)
-4. [Manual de configuración](Manual-de-configuracion)
-5. [Manual de pruebas](Manual-de-pruebas)
-6. [Manual de usuario final](Manual-de-usuario-final)
-7. [Manual de administrador](Manual-de-administrador)
-8. [Guía de contribución](Guia-de-contribucion)
-9. [Roadmap](Roadmap)
+| Servicio | Puerto |
+|---|---|
+| GlassFish HTTP | 8080 |
+| GlassFish administración | 4848 |
+| MySQL | 3306 |
 
-## ☀️ Recursos del proyecto
+## Requerimientos para ejecutar el WAR
 
-- [Repositorio principal](https://github.com/AndreaAN3/Artfolio)
-- [README oficial](https://github.com/AndreaAN3/Artfolio/blob/master/README.md)
-- [Issues](https://github.com/AndreaAN3/Artfolio/issues)
-- [Milestones](https://github.com/AndreaAN3/Artfolio/milestones)
-- [Pull Requests](https://github.com/AndreaAN3/Artfolio/pulls)
-- [Integración continua](https://github.com/AndreaAN3/Artfolio/actions)
-- [Versiones y archivos de implementación](https://github.com/AndreaAN3/Artfolio/releases)
+- Java JDK 25.
+- GlassFish 8.
+- MySQL Server 8.
+- Archivo WAR.
+- Esquema SQL.
+- Navegador web.
 
-## 🎬 Demostración del producto
+No es necesario instalar NetBeans, Maven ni Git
+para ejecutar la aplicación previamente compilada.
 
-El video de demostración se incorporará al finalizar
-la documentación y el cierre del proyecto.
+GlassFish proporciona el servicio HTTP, por lo que
+no se requiere un servidor web independiente.
+
+## Recursos
+
+- [Código fuente](https://github.com/AndreaAN3/Artfolio)
+- [Archivo WAR y SQL](https://github.com/AndreaAN3/Artfolio/releases/tag/v1.0.1)
 
 ---
 
-Made with ♡ for creative souls.
+[Regresar al inicio](Home)
 
-**Artfolio © 2026 — a sunny**
+Artfolio © 2026 — a sunny
